@@ -2,7 +2,6 @@ from math import trunc
 from datetime import timezone
 import asyncio
 import aiohttp
-import async_timeout
 
 BASE_URL = "https://api.foobot.io/v2/"
 DEVICE_URL = BASE_URL + 'owner/{username}/device/'
@@ -155,7 +154,7 @@ class FoobotClient():
     async def _get(self, path, **kwargs):
         if not hasattr(self, '_session'):
             self._session = aiohttp.ClientSession()
-        with async_timeout.timeout(self._timeout):
+        async with asyncio.timeout(self._timeout):
             resp = await self._session.get(
                     path, headers=dict(self._headers, **kwargs))
             resp_text = await resp.text()

@@ -32,8 +32,4 @@ You can register for one at their `developers site <https://api.foobot.io/apidoc
 Compatibility
 -------------
 
- * Python 3.5
- * Python 3.6
- * Python 3.7
- * Python 3.8
- * Python 3.9
+ * Python 3.11+

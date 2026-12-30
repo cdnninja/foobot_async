@@ -8,24 +8,19 @@ setuptools.setup(
     author="Fabien Piuzzi",
     author_email="fabien@reefab.net",
 
-    long_description='asyncio-friendly python API for Foobot Air Quality Monitors (https://foobot.io). Requires Python 3.5+',
+    long_description='asyncio-friendly python API for Foobot Air Quality Monitors (https://foobot.io). Requires Python 3.11+',
     license='MIT',
 
     packages=setuptools.find_packages(exclude=['tests', '*.tests', '*.tests.*']),
 
-    install_requires=['aiohttp>=3.10.0', 'async_timeout'],
+    install_requires=['aiohttp>=3.10.0'],
+    python_requires='>=3.11',
     zip_safe=True,
 
     classifiers=[
         'Development Status :: 4 - Beta',
         'License :: OSI Approved :: MIT License',
         'Programming Language :: Python',
-        'Programming Language :: Python :: 3.5',
-        'Programming Language :: Python :: 3.6',
-        'Programming Language :: Python :: 3.7',
-        'Programming Language :: Python :: 3.8',
-        'Programming Language :: Python :: 3.9',
-        'Programming Language :: Python :: 3.10',
         'Programming Language :: Python :: 3.11',
     ],
 )
